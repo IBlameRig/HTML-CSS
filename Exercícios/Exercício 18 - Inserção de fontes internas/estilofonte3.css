@@ -1,0 +1,19 @@
+body{
+font-family: cursive;
+font-size: medium;
+font-weight: 900;
+font-style: italic;
+
+
+}
+
+h1{ 
+    text-align: center;
+}
+
+h2{
+    text-align: right;
+}p{
+    text-align: justify;
+    text-indent: 30px;
+}

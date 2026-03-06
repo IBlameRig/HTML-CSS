@@ -1,0 +1,40 @@
+@charset "UTF-8";
+
+body {
+background-color: #66C2CD   ;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1{
+color: #38abb8;
+
+
+}
+h2{
+
+color: #3595A0;
+text-decoration: underline;
+}
+h1#principal{
+text-align: center;
+background-color: #193761  ;
+
+}
+
+.basico{
+color: #00F585;
+
+text-decoration: underline;
+}
+
+.intermediario{
+color: #F5A500;
+
+text-decoration: underline;
+}
+
+.avançado{
+color: #F56800;
+
+text-decoration: underline;
+}

@@ -1,0 +1,48 @@
+@charset "UTF-8";
+
+* {
+    /*height: 100%;*/
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+
+}
+
+p {
+    text-align: justify;
+
+}
+
+body {
+    background-image: linear-gradient(45deg, #4F5954, #878C80, #262621);
+    background-attachment: fixed;
+
+
+}
+
+main {
+
+    border-radius: 10px;
+
+    background-color: white;
+    box-shadow: 5px 5px 15px #212226;
+    width: 600px;
+    padding: 10px;
+    margin: auto;
+
+
+
+}
+
+h1 {
+    color: #BDBFAE;
+    text-align: center;
+    text-shadow: 1px 1px 0px #7b7c71;
+
+
+}
+
+h2 {
+    color: #4C5359;
+
+
+}

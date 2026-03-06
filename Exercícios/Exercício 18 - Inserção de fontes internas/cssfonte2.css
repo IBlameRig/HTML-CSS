@@ -1,0 +1,19 @@
+@font-face {
+    font-family: 'Barox';
+    src: url('fontes/Barox-DemoVersion-Regular.otf')format('opentype');
+    src: url('fontes/Barox-DemoVersion-Regular.ttf')format('truetype');
+font-size: 10em;
+font-weight: bolder;
+font-style: italic;
+
+
+}
+
+
+
+body {
+    font-family: 'Barox';
+
+
+
+}
